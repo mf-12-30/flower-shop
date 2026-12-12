@@ -3,41 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>اتصل بنا | اسم المحل</title>
+  <title>من نحن | ورد ميامي</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <p class="logo">اسم المحل</p>
+    <p class="logo">ورد ميامي</p>
     <nav>
-      <ul><li><a href="index.html">الرئيسية</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html" aria-current="page">اتصل بنا</a></li></ul>
+      <ul><li><a href="index.html">الرئيسية</a></li><li><a href="about.html" aria-current="page">من نحن</a></li><li><a href="contact.html">اتصل بنا</a></li></ul>
     </nav>
   </header>
   <main>
     <section>
-      <h1>اتصل بنا</h1>
-      <form action="#" method="post">
-        <label for="name">الاسم</label>
-        <input type="text" id="name" name="name" required>
-        <label for="email">البريد الإلكتروني</label>
-        <input type="email" id="email" name="email" required>
-        <label for="subject">الموضوع</label>
-        <input type="text" id="subject" name="subject" required>
-        <label for="message">الرسالة</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-        <button type="submit">إرسال</button>
-      </form>
+      <h1>من نحن</h1>
+      <p>محل متخصص بالورد والبوكيهات، ورسالتنا أن تصل مشاعرك بشكل جميل.</p>
+      <img src="images/bouquet.svg" alt="رسم لبوكيه من بوكيهات المحل">
     </section>
     <section>
-      <h2>معلومات التواصل</h2>
-      <ul>
-        <li>العنوان: اكتب العنوان هنا</li>
-        <li>الهاتف: اكتب الرقم هنا</li>
-      </ul>
+      <h2>قائمة الباقات</h2>
+      <table>
+        <tr><th>الباقة</th><th>المحتوى</th><th>السعر (د.ع)</th></tr>
+        <tr><td>الوردية</td><td>7 وردات وتغليف</td><td>15,000</td></tr>
+        <tr><td>المميزة</td><td>15 وردة وبطاقة</td><td>30,000</td></tr>
+        <tr><td>الفاخرة</td><td>30 وردة وعلبة شوكولاتة</td><td>60,000</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>اختر باقة هديتك</h2>
+      <label for="pack">الباقة</label>
+      <select id="pack">
+        <option value="">اختر باقة</option>
+        <option value="15000">الوردية</option>
+        <option value="30000">المميزة</option>
+        <option value="60000">الفاخرة</option>
+      </select>
+      <p id="price" aria-live="polite">اختر باقة لعرض سعرها</p>
     </section>
   </main>
   <footer>
-    <p>اسم المحل — العنوان — رقم الهاتف</p>
+    <p>ورد ميامي — العنوان — رقم الهاتف</p>
   </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
